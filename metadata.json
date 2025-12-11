@@ -1,0 +1,5 @@
+{
+  "name": "DragonScribe",
+  "description": "A comprehensive D&D 5e companion app featuring party management, initiative tracking, a 3D-style dice roller, and an AI-powered Dungeon Master assistant utilizing Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
